@@ -10,6 +10,7 @@
     * [[Exporting an animation to GMT | Exporting-Animations#exporting-an-animation-to-gmt]]
     * [[Exporting a camera animation to CMT | Exporting-Animations#exporting-a-camera-animation-to-cmt]]
     * [[Exporting a facial pose to IFA | Exporting-Animations#exporting-a-facial-pose-to-ifa]]
+    * [[Exporting Face Target GMT | Exporting-Animations#exporting-face-target-gmt]]
   * [[Modifying Animation Patterns]]
     * [[Animation patterns | Modifying-Animation-Patterns#animation-patterns]]
     * [[Modifying patterns | Modifying-Animation-Patterns#modifying-patterns]]
