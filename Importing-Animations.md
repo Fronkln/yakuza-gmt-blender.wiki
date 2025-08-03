@@ -1,3 +1,4 @@
+
 This article explains how to import Yakuza animations to Blender.
 
 ***
@@ -18,7 +19,7 @@ The import dialog can be found in the File menu in Blender: `File -> Import -> Y
 
 After opening the dialog, browse for the GMT file you want to import and select it. Next, you should check the Import Options on the right side of the dialog, and change them according to the GMT you're importing:
 
-![image](https://user-images.githubusercontent.com/52977072/174430114-1c715b26-03f6-40fc-8b5e-133f82bfa182.png)
+<img width="292" height="175" alt="image" src="https://github.com/user-attachments/assets/4f228d69-56cf-4db1-b85a-0cdeecbe7cec" />
 
 **The addon will automatically detect the GMT version for you, so you don't need to select which game it is from.**
 
@@ -27,6 +28,10 @@ Here's a brief explanation on the options:
 - **Target Armature**: The armature (existing in the scene) that the animation will be imported to. This is automatically chosen based on the armature that is currently selected in the scene, but it can be changed here. This affects how the animation works, so it's important that you use the correct armature (i.e. Yakuza 0 Kiryu armature for Yakuza 0/Kiwami Baka Mitai animation).
 
 - **Merge Vector**: This option merges the animation from `vector_c_n` bone to `center_c_n` to make it much simpler to modify the animation. You should keep it enabled at all times. Only disable it if you want to see the raw animation and *not* modify it at all.
+
+- **Use Scale**: This option scales the armature based on the character height (in cm) provided for accurate preview of the animation. Mostly applies to OOE and OE games.
+
+- **Import as Path Animation**: Some animations don't have any bone names in them and just animate the root bone. This can be used to import such animations. Mostly used in asset animations in HActs.
 
 - **Is Auth/Hact**: If the GMT you're importing comes from the `auth` or `hact` folders/pars in the game, then you should enable this option. Otherwise (if the GMT is from `motion` folder or somewhere else), keep it disabled. It affects how `vector_c_n` is merged, and is required to be correct according to the origin of the GMT in order to properly import the animation.
 
