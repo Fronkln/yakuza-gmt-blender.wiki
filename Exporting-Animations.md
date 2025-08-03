@@ -1,3 +1,4 @@
+
 This article explains how to export animations from Blender to the GMT format.
 
 ***
@@ -76,3 +77,6 @@ Note that **Depth of Field** can only be exported as **Focus distance**. If you 
 
 ## Exporting a facial pose to IFA
 The exporting process is similar to exporting GMTs, so you can refer to [[this section | Exporting-Animations#exporting-an-animation-to-gmt]]. Note that only the **Armature** and **Action** options will be available.
+
+## Exporting Face Target GMT
+If you have followed steps on [[Importing Face Target GMT Animation | Importing-Animations#importing-face-target-gmt]] face target animation will be exported based on the keyframes of the shape keys. Ensure that you don't have keyframes on the face bones (other than face_c_n of course), as these could stop the face target animation from being visible.
