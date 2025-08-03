@@ -4,6 +4,7 @@
     * [[Importing a GMT file | Importing-Animations#importing-a-gmt-file]]
     * [[Importing a CMT file | Importing-Animations#importing-a-cmt-file]]
     * [[Importing an IFA file | Importing-Animations#importing-an-ifa-file]]
+    * [[Importing Face Target GMT Animation | Importing-Animations#importing-face-target-gmt-animation]]
   * [[Exporting Animations]]
     * [[Before exporting | Exporting-Animations#before-exporting]]
     * [[Exporting an animation to GMT | Exporting-Animations#exporting-an-animation-to-gmt]]
