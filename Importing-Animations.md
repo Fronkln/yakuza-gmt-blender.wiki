@@ -1,4 +1,5 @@
 
+
 This article explains how to import Yakuza animations to Blender.
 
 ***
@@ -56,3 +57,15 @@ After importing, the animation will applied on the camera in the scene. You shou
 
 ## Importing an IFA file
 IFA files contain facial poses for Yakuza 3-5. They can be imported as well. The importing process is similar to importing GMTs, but you only need to care about the **Target Armature** in the importer options. Other options are irrelevant.
+
+## Importing Face Target GMT
+OE and DE GMTs support animating the face through face targets. This allows face animation to look proper on all sorts of characters' faces compared to animating the bones directly which would make it look bad on other faces. This technique is commonly used on OE and DE HActs.
+
+Instructions for OE (untested in DE but the process should be the same other than finding the face target gmt)
+1) Import the character model through GMD plugin in **Animation mode** (**Import > Yakuza Skinned GMD for animation**) (else, the face might look wrong!)
+2) Merge all meshes into one by selecting them all and pressing CTRL+J (so that it looks accurate) if you don't do this it will try to import it into any mesh that has **face** in its name and it may look a bit inaccurate
+3) Import the face target GMT through **Import > Yakuza Face Target Animation** (example: f_kiryu_res.gmt in the mesh directory or the generic ones in chara_common/face_target_common)
+4) The mesh should now have shape keys. Select the mesh and go to **Data > Shape Keys** to confirm.
+5) Import your GMT onto the character. Their face should be animated through the shape keys if the GMT is using Face Target to animate the face.
+
+You only have to do steps 1-4 once.
